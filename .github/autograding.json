@@ -1,0 +1,34 @@
+{
+  "tests": [
+    {
+      "name": "Equal Weight Portfolio",
+      "run": "python Markowitz.py --score eqw",
+      "timeout": 60,
+      "points": 30
+    },
+    {
+      "name": "Risk Parity Portfolio",
+      "run": "python Markowitz.py --score rp",
+      "timeout": 60,
+      "points": 30
+    },
+    {
+      "name": "Mean Variance Portfolio",
+      "run": "python Markowitz.py --score mv",
+      "timeout": 60,
+      "points": 40
+    },
+    {
+      "name": "Sharpe Ratio > 1",
+      "run": "python Markowitz_2.py --score one",
+      "timeout": 60,
+      "points": 30
+    },
+    {
+      "name": "Sharpe Ratio > SPY",
+      "run": "python Markowitz_2.py --score spy",
+      "timeout": 60,
+      "points": 30
+    }
+  ]
+}
